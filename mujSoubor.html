@@ -2,22 +2,43 @@
 <head>
     <meta charset="UTF-8">
     <title>Název stránky</title>
+    <div>
+        <style>
+           h1 {
+                color: red;
+                font-family: 'MingLiU-ExtB', 'Arial', 'Myriad Pro', sans-serif, 'Times New Roman', Times, serif;
+            }
+            h2 {
+                color: blue;
+            }
+            h3 {
+                color: green;
+            }
+            h4 {
+                color: yellow;
+            }
+            h5 {
+                color: orange;
+            }
+            h6 {
+                color: purple;
+            }
+        </style>
+    </div>
 </head>
 <body> <!-- body -->
     <p>ahoj</p>
         den
-        <h1>big ahh nadpis</h1>
+        <h1 id="nadpis">big ahh nadpis</h1>
         <h2>podnadpis</h2>
         <h3>podnadpis</h3>
         <h4>podnadpis</h4>
         <h5>podnadpis</h5>
         <h6>podnadpis</h6>
-        <li>radek</li>
         <p>ohohohohohohhohohoohoooooooooooooohohh
             hohoohohhoohohho
         </p>
     <h2>odrážki</h2>
-
     <ul>
         <li>odrážka 1</li>
         <li>odrážka 2</li>
@@ -29,15 +50,18 @@
     </ol>
     <img src="https://soyjakwiki.org/images/a/aa/Gapeheart.gif">
     <hr>
-    <table border="1">
-        <tr>
+    <button id="button1">alkahal</button>
+    <table>
+        <tr width="400">
             <th>hlavička 1</th>
             <th>hlavička 2</th>
         </tr>
-        <tr>
+        <tr colspan="2" height="600">
             <td>data 1</td>
             <td>data 2</td>
+            <td>data 3</td>
         </tr>
+        
     </table>
 </body>
 </html>
